@@ -1,7 +1,6 @@
 name: Deploy
 on:
   push:
-    branches: [ main ]
     paths: 
       - 'src/**'
   workflow_dispatch:
@@ -15,4 +14,3 @@ jobs:
         with:
           apiToken: ${{ secrets.CF_API_TOKEN }}
           accountId: ${{ secrets.CF_ACCOUNT_ID }}
-          command: deploy src/main.js
